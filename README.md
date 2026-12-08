@@ -68,15 +68,15 @@ Week 9 (Dec 9, 2026): Machine learning, AI, and LLMs; confirming your topic for 
 
 Week 10 (Dec 16, 2026): Working on your proposal (self-study)
 
-Week 11 (Jan 13, 2027): YOU-lead session
+Week 11 (Jan 13, 2027): YOU-lead session (Jan)
 
-Week 12 (Jan 20, 2027): YOU-lead session
+Week 12 (Jan 20, 2027): YOU-lead session (Britney, Rean)
 
-Week 13 (Jan 27, 2027): YOU-lead session
+Week 13 (Jan 27, 2027): YOU-lead session (Josue, Camily)
 
-Week 14 (Feb 3, 2027): YOU-lead session
+Week 14 (Feb 3, 2027): YOU-lead session (Mihir, Jean)
 
-Week 15 (Feb 10, 2027): YOU-lead session
+Week 15 (Feb 10, 2027): YOU-lead session (Tushar, Ngoc)
 
 ## FAQs
 
